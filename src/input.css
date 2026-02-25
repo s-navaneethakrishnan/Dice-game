@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.heading {
+  @apply text-6xl text-center justify-center text-red-500;
+}
+.flex-1 {
+  @apply justify-around items-center gap-8;
+}
+
